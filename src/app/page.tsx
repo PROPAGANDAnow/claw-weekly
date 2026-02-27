@@ -18,6 +18,8 @@ export default function Home() {
 
       {/* Hero */}
       <section className="bg-ink min-h-[85vh] flex flex-col items-center justify-center px-6 pt-20 pb-16 relative overflow-hidden">
+        {/* Prism-inspired gradient band */}
+        <div className="absolute bottom-0 left-0 right-0 h-[40%] bg-[linear-gradient(90deg,#161615_2.76%,#ff6435_35.9%,#ffc082_47.7%,#d9f5c9_59.51%,#cccdff_70.86%,#f7f2ef_97.18%)] opacity-30" />
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_rgba(255,255,255,0.03)_0%,_transparent_70%)]" />
         <div className="relative z-10 text-center max-w-4xl mx-auto">
           <p className="text-white/40 text-xs tracking-[0.3em] uppercase mb-8 font-medium">Issue #001 — Launch Issue</p>
